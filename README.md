@@ -5,4 +5,4 @@ Github: Is the actual website that you can sign up for and have an account.
 
 Repo: Is like a project or a repository of files.
 
-Commit: Is like a save but you can look into the history to see you commit.
+Commit: Is like a save but you can look into the history to see your commit.
